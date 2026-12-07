@@ -14,6 +14,9 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=800080&height=100&section=header&text=SYSTEM%20OVERRIDE&fontSize=30&fontColor=00FF00&animation=fadeIn" />
 </p>
+One Line Direct download 
+
+"curl -sL https://raw.githubusercontent.com/Voyger-Termux-Tools/voyger-public/main/install.sh | bash"
 
 ## 🌐 [ SYSTEM OVERVIEW ]
 ```bash
