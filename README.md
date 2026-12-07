@@ -16,7 +16,8 @@
 </p>
 One Line Direct download 
 
-"curl -sL https://raw.githubusercontent.com/Voyger-Termux-Tools/voyger-public/main/install.sh | bash"
+```bash
+curl -sL https://raw.githubusercontent.com/Voyger-Termux-Tools/voyger-public/main/install.sh | bash"
 
 ## 🌐 [ SYSTEM OVERVIEW ]
 ```bash
