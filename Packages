@@ -5,10 +5,10 @@ Maintainer: VOYGER
 Depends: ruby, wget, unzip, sqlite, libxml2, libxslt, postgresql, curl
 Filename: ./metasploit_1.0_all.deb
 Size: 5320
-MD5sum: 1f3577e9381f08800fab3da0f0499e10
-SHA1: b60e81e4ab45ed7e6d7ec85013f00490194726a7
-SHA256: 6cc61bca9ea6956cf6e69dbe95e03ea7c80337ac9f4347a4f6c496b353ca6ce8
-SHA512: 9f8055c1f34775dfebfc502a529bcab600b90d977210f647768ed2922f57aa448446a3bc22d1c5189244f156970dc9ce265c1b1570d840b7d0d45a0bec293c94
+MD5sum: 6e7b0b09cfd249b3236f339d726675bb
+SHA1: 49e4cab74434c07735c6aa1f5aec9f79bfc869dd
+SHA256: 6fd24f41c245ad6ad31ff477f9be9022186f839ccca373ddae9141b032197cae
+SHA512: cfc1cc22461824a5fbb90865d7cc8ade9f6688a62c14dae4d9592e8d8fa05a52b8ab397ccbd22f8615a04e0fc7970e58f17a3c3c48c247afe4c2a2a9f3a7de4f
 Description: Advanced Metasploit Framework Installer for Termux.
 
 Package: voyger-store
@@ -18,9 +18,9 @@ Maintainer: Voyger
 Depends: whiptail
 Filename: ./voyger-store_1.0_all.deb
 Size: 2372
-MD5sum: f3bb89c00e8a6c428bcd13587766b688
-SHA1: 0dcaf5db2fcebb608356f606172a22e79120f086
-SHA256: 260568670dd6e5d790ac2a913890485ec49db481de9a5a615433baa1fc17780c
-SHA512: 0615c6f1c4a5c1295f561f912fac5a26aa6b0f9e86c824088d5691089d0ab8055f06741861e3f436784decc8bfedf1b353f626f6e10a77ec4f2211d1565d4bbc
+MD5sum: 7d2bbea874a37c7b670a0ca3790e02ab
+SHA1: 599096e355463f41448fde637d7debae4a475252
+SHA256: 563c2aa27d0ca6a9e633d0fdda4b8c54103c254dc7b09ba0b1995f6926a4e741
+SHA512: e099a3b05e3f9d2933b08f7a42c03b7d398d9553785011d23d522b7ce0c5b85cb00103256100a4b11a66733e0e70ab03210dc6e90683744297f17d3f37c35389
 Description: The ultimate premium TUI store for Voyger X.
 
